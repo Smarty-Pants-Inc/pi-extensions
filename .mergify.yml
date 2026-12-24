@@ -1,5 +1,4 @@
 merge_queue:
-  mode: serial
   # Second speculative check; https://docs.mergify.com/merge-queue/performance/#parallel-checks; Paul 10-17 17:55Z via chief-of-staff (turn on Mergify features), smarty-dev#14537
   max_parallel_checks: 2
   # Skip intermediate batch results for anti-flake protection; https://docs.mergify.com/merge-queue/batches/#skip-intermediate-results-anti-flake-protection; Paul 10-17 17:55Z via chief-of-staff (turn on Mergify features), smarty-dev#14537
